@@ -18,7 +18,7 @@
   * Users who are part the server should be able to chat in the server's channels
 ## 6. Direct Messaging via private servers (2 days)
   * Users can send direct messages to other users who they are friends with 
-## 7. Dashboard and Profile
+## 7. Dashboard and Profile (1 day)
   * Users have a dashboard where they can update their information
 ## 8. Production ReadME
 
