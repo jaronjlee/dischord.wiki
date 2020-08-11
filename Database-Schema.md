@@ -45,12 +45,12 @@
 | `updated_at`  | datetime  | not null          |
 * `server_id` references `servers`
 
-## `server_messages`
+## `channel_messages`
 | Column Name   | Data Type | Details           |
 |---------------|-----------|-------------------|
 | `id`          | integer   | not null          |
-| `server_id`   | integer   | not null          |
-* `server_id` references `servers`
+| `channel_id`   | integer   | not null          |
+* `channel_id` references `servers`
 
 
 ## `direct_messages`
