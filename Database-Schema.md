@@ -56,12 +56,9 @@
 | Column Name   | Data Type | Details           |
 |---------------|-----------|-------------------|
 | `id`          | integer   | not null          |
+| `owner_id`     | integer   | not null, indexed  |
 | `user_id`     | integer   | not null, indexed  |
+* `owner_id` references `users`
 * `user_id` references `users`
 
 
-## `user_direct_messages`
-| Column Name   | Data Type | Details           |
-|---------------|-----------|-------------------|
-| `user_id`     | integer   | not null, indexed |
-| `direct_message_id`| integer   | not null, indexed |
