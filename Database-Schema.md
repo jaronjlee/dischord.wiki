@@ -69,16 +69,18 @@
 ## `channel_messages`
 | Column Name   | Data Type | Details           |
 |---------------|-----------|-------------------|
-| `id`          | integer   | not null, indexed |
+| `message_id`  | integer   | not null, indexed |
 | `channel_id`  | integer   | not null, indexed |
+* `message_id` references `messages`
 * `channel_id` references `channels`
-* indexed on `channel_id`
+* indexed on `channel_id` and `message_id`
 
 ## `direct_message_messages`
 | Column Name   | Data Type | Details           |
 |---------------|-----------|-------------------|
-| `id`          | integer   | not null, indexed |
+| `message_id`      | integer   | not null, indexed |
 | `direct_message_id`  | integer   | not null, indexed |
+* `message_id` references `messages`
 * `direct_message_id` references `direct_messages`
-* indexed on `direct_message_id`
+* indexed on `direct_message_id` and `message_id`
 
