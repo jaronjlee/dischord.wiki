@@ -41,23 +41,17 @@
 | `id`          | integer   | not null, indexed |
 | `channel_name`| string    | not null, indexed |
 | `server_id`   | integer   | not null          |
+| `channel_chat`| text      |                   |
 | `created_at`  | datetime  | not null          |
 | `updated_at`  | datetime  | not null          |
 * `server_id` references `servers`
-
-## `channel_messages`
-| Column Name   | Data Type | Details           |
-|---------------|-----------|-------------------|
-| `id`          | integer   | not null          |
-| `channel_id`   | integer   | not null          |
-* `channel_id` references `servers`
-
 
 ## `direct_messages`
 | Column Name   | Data Type | Details           |
 |---------------|-----------|-------------------|
 | `id`          | integer   | not null          |
-| `owner_id`     | integer   | not null, indexed  |
+| `direct_message_chat`| integer   | not null   |
+| `owner_id`     | integer   | not null, indexed |
 | `user_id`     | integer   | not null, indexed  |
 * `owner_id` references `users`
 * `user_id` references `users`
