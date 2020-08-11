@@ -1,14 +1,22 @@
 ## 1. Hosting on Heroku
 ## 2. User Auth (2 days)
   * Users should be able to sign up, sign in, and logout
-  * Should have a demo user
+  * Users can use a demo login to try the site
   * Should be styled adequately 
-## 3. Production ReadME
-  *
-
-## 4. Server CRUD
+## 3. Server CRUD
   * Users should be able to create, read, update, and delete servers
-  * Read: Show page, index of all channels
-## 5. Channel CRUD
+  * Read: show page, index of all channels
+  * Update: users should be able to update the name of the server
+    * users should be able to invite people to their servers
+  * Delete: users should be able to delete servers
+## 4. Channel CRUD
   * Users should be able to create, read, update, and delete channels within servers
   * Read: Show page, index of all messages
+  * Update: users should be able to update the name of the channel
+  * Delete: users should be able to delete channels
+## 5. Live Chat
+  * Users who are part the server should be able to chat in the server's channels
+## 6. Direct Messaging via private servers
+  * Users can send direct messages to other users who they are friends with 
+## 7. Production ReadME
+
