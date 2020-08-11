@@ -7,7 +7,7 @@
   * Users should be able to create, read, update, and delete servers
   * Read: show page, index of all channels
   * Update: users should be able to update the name of the server
-    * users should be able to invite people to their servers
+    * Users should be able to invite people to their servers
   * Delete: users should be able to delete servers
 ## 4. Channel CRUD
   * Users should be able to create, read, update, and delete channels within servers
