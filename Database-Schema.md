@@ -48,6 +48,7 @@
 ## `server_messages`
 | Column Name   | Data Type | Details           |
 |---------------|-----------|-------------------|
+| `id`          | integer   | not null          |
 | `server_id`   | integer   | not null          |
 * `server_id` references `servers`
 
