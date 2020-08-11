@@ -31,7 +31,7 @@
 |---------------|-----------|-------------------|
 | `user_id`          | integer   | not null, indexed |
 | `server_id`        | integer   | not null, indexed |
-* joins table to create many to many relationships
+* joins table for users and servers
 * `user_id` references `users` 
 * `server_id` references `servers` 
 
