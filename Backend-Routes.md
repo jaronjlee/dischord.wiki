@@ -21,11 +21,11 @@
   * `PATCH /api/servers/:id/channels/:id` - edits a channel
   * `DELETE /api/servers/:id/channels/:id` - removes a channel
 ### `channel_messages`
-  * `GET /api/channels/:id/channel_messages/` - return's a channel's messages
-  * `POST /api/channels/:id/channel_messages/` - creates a channel_message
+  * `GET /api/channels/:id/channel_messages` - return's a channel's messages
+  * `POST /api/channels/:id/channel_messages` - creates a channel_message
 ### `direct_messages`
-  * `GET /api/users/:id`/direct_messages/` - return's a direct_messages
-  * `POST /api/users/:id`/direct_messages/` - creates a direct_messages
+  * `GET /api/users/:id`/direct_messages` - return's a user's direct_messages
+  * `POST /api/users/:id`/direct_messages` - creates a user's direct_messages
 
-Note: `channel_messages` will store messages in each `channel` and `direct_messages` will store a user's direct messages. 
+Note: `channel_messages` will store messages in each `channel` and `direct_messages` will store direct messages for each `user`
 
