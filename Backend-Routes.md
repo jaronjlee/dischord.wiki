@@ -10,11 +10,13 @@
 ### `servers`
   * `GET /api/servers` - returns relevant servers (filtered by `params`)
   * `GET /api/servers/:id` - returns a server
+    * in the jbuilder files a server's channels can be passed up in json
   * `POST /api/servers` - creates a server
   * `PATCH /api/servers/:id` - edits a server
   * `DELETE /api/servers/:id` - removes a server
 ### `channels`
   * `GET /api/channels/:id` - returns a channel
+    * in the jbuilder files a channel's messages can be passed up in json
   * `POST /api/servers/:id/channels` - creates a channel
   * `PATCH /api/servers/:id/channels/:id` - edits a channel
   * `DELETE /api/servers/:id/channels/:id` - removes a channel
