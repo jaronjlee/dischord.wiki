@@ -46,46 +46,34 @@
                 server_id: 2
             },
         },
-        direct_messages: {
-            1: {
-                id: 1,
-                owner_id: 1,
-                recipient_id: 2
-            },
-        },
-        messages: {
+        channel_messages: {
             1: {
                 id: 1,
                 author_id: 1,
-                body: 'hey',
+                channel_id: 1
+                body: 'hello channel',
             },
             2: {
                 id: 2,
                 author_id: 2,
-                body: 'hello',
-            }
-            3: {
-                id: 3,
-                author_id: 1,
-                body: 'hello everyone in this channel',
+                channel_id: 1                
+                body: 'hi channel people',
             }
         }, 
-        channel_messages: {
+        direct_messages: {
             1: {
-                message_id: 3, 
-                channel_id: 1
-            }
-        },
-        direct_message_messages: {
-            1: {
-                message_id: 1,
-                direct_message_id: 1
+                id: 1,
+                author_id: 1,
+                recipient_id: 2
+                body: 'hi'
             },
-            2: {
-                message_id: 2,
-                direct_message_id: 1
-            }
-        }
+            1: {
+                id: 2,
+                author_id: 2,
+                recipient_id: 1
+                body: 'hey'
+            },
+        },
     },
     session: {
         currentUser: 1
