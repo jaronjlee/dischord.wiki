@@ -21,15 +21,15 @@ The following routes, defined in `App`, will render components between `NavBar` 
       * `DirectMessagesIndexItem`
   * `/servers/new`
     * `ServerForm`
-  * `/servers/:serverID`
+  * `/servers/:serverId`
     * `ServerShow`
-  * `/servers/:serverID/edit`
+  * `/servers/:serverId/edit`
     * `ServerForm`
-  * `/servers/:serverID/channels/new`
+  * `/servers/:serverId/channels/new`
     * `ChannelForm`
-  * `/servers/:serverID/channels`
+  * `/servers/:serverId/channels`
     * `ChannelShow`
-  * `/servers/:serverID/channels/edit`
+  * `/servers/:serverId/channels/edit`
     * `ChannelForm`
 
   
