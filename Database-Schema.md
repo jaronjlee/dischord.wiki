@@ -64,12 +64,12 @@
 | Column Name   | Data Type | Details           |
 |---------------|-----------|-------------------|
 | `id`          | integer   | not null, indexed |
-| `owner_id`     | integer   | not null, indexed |
+| `author_id`     | integer   | not null, indexed |
 |`recipient_id` | integer    | not null, indexed |
 | `body`        | text      | not null          |
 | `created_at`  | datetime  | not null          |
 * indexed on `owner_id` and `recipient_id`
-* `owner_id` references `users`
+* `author_id` references `users`
 * `recipient_id` references `users`
 
 
