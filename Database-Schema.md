@@ -28,9 +28,11 @@
 ## `user_servers`
 | Column Name   | Data Type | Details           |
 |---------------|-----------|-------------------|
+| `id`          | integer   | not null, indexed |
 | `user_id`          | integer   | not null, indexed |
 | `server_id`        | integer   | not null, indexed |
 * indexed on `user_id` and `server_id`
+* unique `id`
 * `user_id` references `users` 
 * `server_id` references `servers` 
 
@@ -45,18 +47,6 @@
 * indexed on `channel_name`
 * `server_id` references `servers`
 
-## `direct_messages`
-| Column Name   | Data Type | Details           |
-|---------------|-----------|-------------------|
-| `id`          | integer   | not null, indexed |
-| `owner_id`     | integer   | not null, indexed |
-|`recipient_id` | integer    | not null, indexed |
-| `body`        | text      | not null          |
-| `created_at`  | datetime  | not null          |
-* indexed on `owner_id` and `recipient_id`
-* `owner_id` references `users`
-* `recipient_id` references `users`
-
 ## `channel_messages`
 | Column Name   | Data Type | Details           |
 |---------------|-----------|-------------------|
@@ -69,5 +59,17 @@
 * `channel_id` references `channels`
 * indexed on `author_id`
 
+
+## `direct_messages`
+| Column Name   | Data Type | Details           |
+|---------------|-----------|-------------------|
+| `id`          | integer   | not null, indexed |
+| `owner_id`     | integer   | not null, indexed |
+|`recipient_id` | integer    | not null, indexed |
+| `body`        | text      | not null          |
+| `created_at`  | datetime  | not null          |
+* indexed on `owner_id` and `recipient_id`
+* `owner_id` references `users`
+* `recipient_id` references `users`
 
 
